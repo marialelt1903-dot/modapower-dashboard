@@ -1,0 +1,7 @@
+{
+  "name": "MODAPOWER - Sistema de Gestión",
+  "description": "Plataforma integral para la gestión de puestas en marcha, cotizaciones de servicio y reclamos de garantía para grupos electrógenos Modasa.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
